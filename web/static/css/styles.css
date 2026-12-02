@@ -1,0 +1,30 @@
+:root { color-scheme: light dark; --border:#c9cdd3; --muted:#68717d; --good:#167b43; --bad:#b42318; --warn:#9a6700; --panel:#f5f7f9; }
+    * { box-sizing: border-box; }
+    body { max-width: 1050px; margin: 2rem auto; padding: 0 1.25rem 3rem; font: 16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    h1 { margin-bottom:.25rem; }
+    .intro,.muted { color:var(--muted); }
+    .panel { border:1px solid var(--border); border-radius:10px; padding:1rem; margin:1rem 0; }
+    label { display:block; font-weight:600; margin-bottom:.4rem; }
+    input { width:100%; padding:.75rem; border:1px solid var(--border); border-radius:6px; font:inherit; }
+    button { border:0; border-radius:6px; padding:.7rem 1.1rem; font:inherit; font-weight:600; cursor:pointer; background:#1769aa; color:white; }
+    button:disabled { opacity:.6; cursor:wait; }
+    .toolbar { display:flex; gap:.75rem; align-items:center; flex-wrap:wrap; margin-top:.8rem; }
+    .status { padding:.75rem 1rem; border-radius:7px; font-weight:700; }
+    .status.good { color:var(--good); background:rgba(22,123,67,.1); }
+    .status.bad { color:var(--bad); background:rgba(180,35,24,.1); }
+    .status.warn { color:var(--warn); background:rgba(154,103,0,.1); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.75rem; margin:.75rem 0; }
+    .metric { padding:.7rem; border:1px solid var(--border); border-radius:7px; }
+    .metric strong { display:block; font-size:.85rem; color:var(--muted); }
+    ul { padding-left:1.4rem; }
+    li { margin:.25rem 0; overflow-wrap:anywhere; }
+    .error { color:var(--bad); }
+    .warning { color:var(--warn); }
+    .success { color:var(--good); }
+    details { margin-top:1rem; }
+    pre { max-height:480px; overflow:auto; padding:1rem; border-radius:7px; background:var(--panel); white-space:pre-wrap; overflow-wrap:anywhere; }
+    code { overflow-wrap:anywhere; }
+    .small { font-size:.9rem; }
+    .section-title { margin-top:1.2rem; margin-bottom:.3rem; }
+    a { overflow-wrap:anywhere; }
+    @media (prefers-color-scheme: dark) { :root { --border:#414852; --panel:#20262e; } }

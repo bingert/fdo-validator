@@ -1,0 +1,373 @@
+[
+  {
+    "pid": "21.11101/TEST-C-S3-001",
+    "step": "S-3",
+    "description": "Minimal Root profile",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S4-001",
+    "step": "S-4",
+    "description": "Mandatory attributes present",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S4-002",
+    "step": "S-4",
+    "description": "Reordered attributes",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S7-001",
+    "step": "S-7",
+    "description": "Optional count present",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S7-002",
+    "step": "S-7",
+    "description": "Inherited required label",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S7-003",
+    "step": "S-7",
+    "description": "Refined mandatory count",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S7-004",
+    "step": "S-7",
+    "description": "Strict profile",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-001",
+    "step": "S-8",
+    "description": "Integer zero",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-002",
+    "step": "S-8",
+    "description": "Boolean",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-003",
+    "step": "S-8",
+    "description": "Whitelist",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-004",
+    "step": "S-8",
+    "description": "Blacklist",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-005",
+    "step": "S-8",
+    "description": "Inclusive lower boundary",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-006",
+    "step": "S-8",
+    "description": "Attribute reference",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-007",
+    "step": "S-8",
+    "description": "Integer union member",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-008",
+    "step": "S-8",
+    "description": "Inline combination",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-009",
+    "step": "S-8",
+    "description": "Profile reference",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-010",
+    "step": "S-8",
+    "description": "Allof both pass",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-011",
+    "step": "S-8",
+    "description": "Anyof syntax passes",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-012",
+    "step": "S-8",
+    "description": "Anyof reference passes",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-013",
+    "step": "S-8",
+    "description": "Default string",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-014",
+    "step": "S-8",
+    "description": "String union member",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-C-S8-015",
+    "step": "S-8",
+    "description": "Near upper boundary",
+    "expected": "valid"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S2-001",
+    "step": "S-2",
+    "description": "Unregistered PID",
+    "expected": "not_resolved"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S3-001",
+    "step": "S-3",
+    "description": "Conventional Handle without FDO attributes",
+    "expected": "invalid",
+    "missing": [
+      "Type",
+      "Profile",
+      "Data"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-001",
+    "step": "S-4",
+    "description": "Missing Type",
+    "expected": "invalid",
+    "missing": [
+      "Type"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-002",
+    "step": "S-4",
+    "description": "Missing Profile",
+    "expected": "invalid",
+    "missing": [
+      "Profile"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-003",
+    "step": "S-4",
+    "description": "Missing Data",
+    "expected": "invalid",
+    "missing": [
+      "Data"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-004",
+    "step": "S-4",
+    "description": "Missing Profile, Data",
+    "expected": "invalid",
+    "missing": [
+      "Profile",
+      "Data"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-005",
+    "step": "S-4",
+    "description": "Missing Type, Data",
+    "expected": "invalid",
+    "missing": [
+      "Type",
+      "Data"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-006",
+    "step": "S-4",
+    "description": "Missing Type, Profile",
+    "expected": "invalid",
+    "missing": [
+      "Type",
+      "Profile"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S4-007",
+    "step": "S-4",
+    "description": "Missing Type, Profile, Data",
+    "expected": "invalid",
+    "missing": [
+      "Type",
+      "Profile",
+      "Data"
+    ]
+  },
+  {
+    "pid": "21.11101/TEST-NC-S6-002",
+    "step": "S-6",
+    "description": "Unregistered profile",
+    "expected": "invalid",
+    "errorContains": "referenced profile '21.11101/TEST-UNRESOLVED-PROFILE' is invalid or cannot be resolved: "
+  },
+  {
+    "pid": "21.11101/TEST-NC-S7-001",
+    "step": "S-7",
+    "description": "Missing label",
+    "expected": "cardinality",
+    "attribute": "21.11101/TestAttrLabel"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S7-002",
+    "step": "S-7",
+    "description": "Repeated label",
+    "expected": "cardinality",
+    "attribute": "21.11101/TestAttrLabel"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S7-003",
+    "step": "S-7",
+    "description": "Missing inherited label",
+    "expected": "cardinality",
+    "attribute": "21.11101/TestAttrLabel"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S7-004",
+    "step": "S-7",
+    "description": "Missing refined count",
+    "expected": "cardinality",
+    "attribute": "21.11101/TestAttrCount"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S7-005",
+    "step": "S-7",
+    "description": "Prohibited additional attribute",
+    "expected": "invalid",
+    "errorContains": "Instance contains attributes not declared by its resolved profiles: 21.11101/TestAttrBoolean"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-001",
+    "step": "S-8",
+    "description": "Expected primitive type 'integer'",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrCount",
+    "errorContains": "Expected primitive type 'integer'"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-002",
+    "step": "S-8",
+    "description": "does not match regex",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrLabel",
+    "errorContains": "does not match regex"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-003",
+    "step": "S-8",
+    "description": "Expected primitive type 'boolean'",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrBoolean",
+    "errorContains": "Expected primitive type 'boolean'"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-004",
+    "step": "S-8",
+    "description": "is not in whitelist",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrWhitelist",
+    "errorContains": "is not in whitelist"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-005",
+    "step": "S-8",
+    "description": "is in blacklist",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrBlacklist",
+    "errorContains": "is in blacklist"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-006",
+    "step": "S-8",
+    "description": "outside NumericInterval",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrInterval",
+    "errorContains": "outside NumericInterval"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-007",
+    "step": "S-8",
+    "description": "is not in the allowed attribute-reference list",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrReference",
+    "errorContains": "is not in the allowed attribute-reference list"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-008",
+    "step": "S-8",
+    "description": "did not match any union member",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrUnion",
+    "errorContains": "did not match any union member"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-009",
+    "step": "S-8",
+    "description": "Combination sub-attribute 21.11101/TestAttrLabel has 0 value(s)",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrCombination",
+    "errorContains": "Combination sub-attribute 21.11101/TestAttrLabel has 0 value(s)"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-010",
+    "step": "S-8",
+    "description": "is not derived from any allowed profile",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrProfileRef",
+    "errorContains": "is not derived from any allowed profile"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-011",
+    "step": "S-8",
+    "description": "does not match regex",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrAllOf",
+    "errorContains": "does not match regex"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-012",
+    "step": "S-8",
+    "description": "No validation mechanism succeeded",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrAnyOf",
+    "errorContains": "No validation mechanism succeeded"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-013",
+    "step": "S-8",
+    "description": "outside NumericInterval",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrInterval",
+    "errorContains": "outside NumericInterval"
+  },
+  {
+    "pid": "21.11101/TEST-NC-S8-014",
+    "step": "S-8",
+    "description": "Cannot resolve attribute-definition reference 21.11101/TEST-UNRESOLVED-ATTRIBUTE",
+    "expected": "value",
+    "attribute": "21.11101/TestAttrReference",
+    "errorContains": "Cannot resolve attribute-definition reference 21.11101/TEST-UNRESOLVED-ATTRIBUTE"
+  }
+]

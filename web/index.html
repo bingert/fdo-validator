@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FDO Validator</title>
+  <!-- Configure Content-Security-Policy as an HTTP response header on the web server. -->
+  <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+  <h1>FDO Validator</h1>
+  <p class="intro">Validate a PID-identified FDO record against its registered profiles, inherited profiles and attribute definitions. This temporary version accepts Handle identifiers only.</p>
+
+  <section class="panel">
+    <label for="pidInput">PID to validate</label>
+    <input id="pidInput" type="text" value="" placeholder="Enter a Handle (prefix/suffix)" maxlength="2048" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="handleHelp">
+    <p id="handleHelp" class="muted small">Enter a Handle in prefix/suffix form, for example 21.11155/SDK. Other identifier systems are temporarily disabled.</p>
+    <div class="toolbar">
+      <button id="validateBtn" type="button">Validate identifier</button>
+      <span id="activity" class="muted small" aria-live="polite"></span>
+    </div>
+    <p class="muted small">Only Handle identifiers are accepted in this temporary version. Records are retrieved directly through the Handle REST API. PIDMR discovery is disabled until the service is reliable again. The mandatory FDO attributes are detected by their /Type, /Profile and /Data suffixes; no Core namespace is required for this check.</p>
+  </section>
+
+  <section id="result" class="panel" hidden aria-live="polite">
+    <div id="status" class="status"></div>
+    <div id="metrics" class="grid"></div>
+    <div id="errorsBlock"></div>
+    <div id="warningsBlock"></div>
+    <div id="checksBlock"></div>
+    <details>
+      <summary>Full JSON validation report</summary>
+      <pre id="jsonReport"></pre>
+    </details>
+    <details>
+      <summary>Resolved metadata record</summary>
+      <pre id="rawRecord"></pre>
+    </details>
+  </section>
+  <script type="module" src="validator-ui.mjs"></script>
+</body>
+</html>
