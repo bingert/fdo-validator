@@ -133,8 +133,8 @@ Upload the `web/` and `src/` directories, preserving their relative positions:
 fairdo.org/validator/
 ├── index.html
 ├── static
-    └── css
-        └── styles.css
+│   └── css
+│       └── styles.css
 ├── validator-ui.mjs
 ├── validator.js
 ├── validator-api.mjs
